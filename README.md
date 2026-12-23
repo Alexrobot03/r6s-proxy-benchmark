@@ -1,4 +1,6 @@
-# 嵌入式 ARM64 路由平台 eBPF 透明代理内核性能对比测试报告
+# honk vs sing-box-ebpf：2000M 口径 eBPF 透明代理内核性能对比测试报告
+
+> **被测内核**：**honk**（Rust / dae 风格 eBPF） vs **sing-box-ebpf**（Go / socket_assign eBPF）
 
 **报告编号**：NET-PERF-2026-1223-01  
 **文档版本**：v2.0（公开脱敏版）  
