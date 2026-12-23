@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8"><title>eBPF 透明代理内核性能对比测试报告</title><style>*{box-sizing:border-box}body{margin:0;background:#070b12;color:#e8f1fb;font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}.wrap{width:1320px;margin:0 auto;padding:34px 36px 40px}h1{font-size:28px;margin:0 0 6px;letter-spacing:.3px}h2{font-size:17px;margin:22px 0 10px;color:#9fdff5}.sub{color:#8fa3bf;font-size:13.5px;margin-bottom:18px}.meta{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px}.tag{display:inline-block;padding:3px 10px;border-radius:999px;border:1px solid #1b3a4f;color:#9fdff5;font-size:12px}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:14px 0}.card{background:#0c1320;border:1px solid #1b2a3f;border-radius:12px;padding:14px 16px}.card .k{color:#8fa3bf;font-size:12px}.card .v{font-size:25px;font-weight:700;margin-top:4px;color:#67e8f9}.card .v.amber{color:#fbbf24}.card .s{font-size:12px;color:#7c8da6;margin-top:2px}table{width:100%;border-collapse:collapse;font-size:13.5px;background:#0c1320;border:1px solid #1b2a3f;border-radius:10px;overflow:hidden}th,td{padding:9px 12px;border-bottom:1px solid #1b2a3f;text-align:right}th:first-child,td:first-child{text-align:left}th{background:#111c2e;color:#9fdff5;font-weight:600}.note{background:#0c1b2b;border:1px solid #1d3c55;border-left:3px solid #22d3ee;padding:12px 14px;border-radius:8px;color:#c8d8ea;font-size:13.5px;line-height:1.75}.chartbox{background:#0b1220;border:1px solid #1b2a3f;border-radius:12px;padding:10px 12px 8px}.term{background:#050910;border:1px solid #1e3350;border-radius:12px;padding:18px 20px;font:13px/1.65 ui-monospace,"SF Mono",Menlo,Consolas,monospace;color:#cfe3f7;white-space:pre-wrap}.term .g{color:#6ee7b7}.term .y{color:#fbbf24}.term .c{color:#67e8f9}.term .m{color:#8fa3bf}.foot{color:#64748b;font-size:12px;margin-top:22px}.doc{font-size:12.5px;color:#8fa3bf;margin-bottom:16px}</style></head><body><div class="wrap">
+<h1>eBPF 透明代理内核性能对比测试报告</h1>
+<div class="doc">报告编号：NET-PERF-2026-1223-01 · 版本 v2.0（公开脱敏版） · 发布日期：2026-12-23</div>
+<div class="meta"><span class="tag">ARM64 8 核 / 8GB</span><span class="tag">Armbian 26.8.10</span><span class="tag">Linux 7.3.9</span><span class="tag">2000 Mbps PPPoE 口径</span><span class="tag">公开镜像直连测试</span></div>
+<h2>测试概述</h2>
+<div class="note">在同一硬件平台、同一局域网测试源、同一国内公开镜像目标与同一规则口径下，对现役内核 <code>sing-box-ebpf</code> 与备用内核 <code>honk</code> 进行 2000 Mbps 口径的 A/B 转发性能测试。测试流量经各自 eBPF 透明代理数据面后命中直连规则出 WAN，以 8 并发持续下载 10 秒并采集 100ms 遥测数据。</div>
+<h2>汇总结果</h2>
+<div class="cards">
+<div class="card"><div class="k">sing-box-ebpf 吞吐</div><div class="v">2051.7 Mbps</div><div class="s">2.581 GB / 10.07s</div></div>
+<div class="card"><div class="k">honk 吞吐</div><div class="v amber">2005.5 Mbps</div><div class="s">2.535 GB / 10.11s</div></div>
+<div class="card"><div class="k">路由器总 CPU（均值）</div><div class="v">23.5% / 17.0%</div><div class="s">sing-box / honk</div></div>
+<div class="card"><div class="k">峰值 RSS</div><div class="v">62.4 / 66.7 MB</div><div class="s">sing-box / honk</div></div>
+</div>
+<table>
+<tr><th>指标</th><th>sing-box-ebpf</th><th>honk</th><th>对比</th></tr>
+<tr><td>应用层吞吐</td><td>2051.7 Mbps</td><td>2005.5 Mbps</td><td>差异 2.3%（波动范围内）</td></tr>
+<tr><td>下载总量</td><td>2,581,444,528 B</td><td>2,534,995,888 B</td><td>均 8/8 流 HTTP 200</td></tr>
+<tr><td>WAN 接收字节</td><td>2,601,856,816 B</td><td>2,554,304,501 B</td><td>与负载一致</td></tr>
+<tr><td>路由器总 CPU 均值</td><td>23.5%</td><td>17.0%</td><td>honk 低 27.7%</td></tr>
+<tr><td>单位吞吐 CPU</td><td>11.45 %/Gbps</td><td>8.48 %/Gbps</td><td>honk 低约 25.9%</td></tr>
+<tr><td>内核进程 CPU（单核口径）</td><td>41.6%</td><td>0.9%</td><td>参考项，honk 更多在内核/eBPF 完成</td></tr>
+<tr><td>峰值 RSS</td><td>62.4 MB</td><td>66.7 MB</td><td>honk +4.3 MB</td></tr>
+</table>
+<h2>结论</h2>
+<div class="note">1. 两者在 2000M 口径下均达到约 2.0 Gbps，吞吐基本持平；<br>2. honk 路由器总 CPU 更低（17.0% vs 23.5%），单位吞吐 CPU 低约 26%；<br>3. 内存占用接近；<br>4. 现役 sing-box-ebpf 性能余量充足且运维链路完整，建议继续作为主力内核，honk 作为低 CPU 备用方案。</div>
+<div class="foot">公开脱敏报告 · 不含节点地址、凭据、密钥或内部网络信息 · 原始数据见 data/ 目录</div>
