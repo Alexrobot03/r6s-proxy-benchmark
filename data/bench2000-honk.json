@@ -1,0 +1,624 @@
+{
+  "kernel": "honk",
+  "streams": 8,
+  "wall_s": 10.11,
+  "bytes": 2534995888,
+  "mbps": 2005.5,
+  "wan_rx_bytes": 2554304501,
+  "router_cpu_pct": 17.0,
+  "proc_cpu_pct": 0.9,
+  "peak_rss_mb": 66.7,
+  "sizes": [
+    175030006,
+    90324726,
+    724270838,
+    35913462,
+    734641910,
+    128696054,
+    374603510,
+    271515382
+  ],
+  "errs": [],
+  "history": [
+    {
+      "t": 0.11,
+      "wan_mbps": 0.3,
+      "router_cpu_pct": 58.0,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 0.21,
+      "wan_mbps": 17.7,
+      "router_cpu_pct": 8.6,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 0.31,
+      "wan_mbps": 116.4,
+      "router_cpu_pct": 1.2,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 0.41,
+      "wan_mbps": 823.3,
+      "router_cpu_pct": 6.3,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 0.51,
+      "wan_mbps": 2308.1,
+      "router_cpu_pct": 13.3,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 0.61,
+      "wan_mbps": 1573.5,
+      "router_cpu_pct": 9.0,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 0.71,
+      "wan_mbps": 2208.1,
+      "router_cpu_pct": 15.0,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 0.81,
+      "wan_mbps": 2304.5,
+      "router_cpu_pct": 13.4,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 0.91,
+      "wan_mbps": 2277.0,
+      "router_cpu_pct": 12.3,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 1.02,
+      "wan_mbps": 1658.7,
+      "router_cpu_pct": 10.1,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 1.12,
+      "wan_mbps": 2277.0,
+      "router_cpu_pct": 16.2,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 1.22,
+      "wan_mbps": 2283.9,
+      "router_cpu_pct": 13.9,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 1.32,
+      "wan_mbps": 2270.3,
+      "router_cpu_pct": 17.5,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 1.42,
+      "wan_mbps": 2311.7,
+      "router_cpu_pct": 19.5,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 1.52,
+      "wan_mbps": 2285.6,
+      "router_cpu_pct": 15.0,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 1.62,
+      "wan_mbps": 2277.6,
+      "router_cpu_pct": 17.3,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 1.72,
+      "wan_mbps": 2279.9,
+      "router_cpu_pct": 15.2,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 1.82,
+      "wan_mbps": 2320.4,
+      "router_cpu_pct": 30.4,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 1.92,
+      "wan_mbps": 2004.1,
+      "router_cpu_pct": 19.0,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 2.02,
+      "wan_mbps": 1355.6,
+      "router_cpu_pct": 9.1,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 2.12,
+      "wan_mbps": 1623.5,
+      "router_cpu_pct": 13.9,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 2.22,
+      "wan_mbps": 2125.1,
+      "router_cpu_pct": 15.2,
+      "proc_cpu_pct": 9.9
+    },
+    {
+      "t": 2.32,
+      "wan_mbps": 2033.2,
+      "router_cpu_pct": 18.8,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 2.42,
+      "wan_mbps": 2097.6,
+      "router_cpu_pct": 21.2,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 2.52,
+      "wan_mbps": 2087.8,
+      "router_cpu_pct": 17.7,
+      "proc_cpu_pct": 9.9
+    },
+    {
+      "t": 2.62,
+      "wan_mbps": 2049.8,
+      "router_cpu_pct": 17.5,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 2.73,
+      "wan_mbps": 2131.4,
+      "router_cpu_pct": 12.8,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 2.83,
+      "wan_mbps": 2100.2,
+      "router_cpu_pct": 13.6,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 2.93,
+      "wan_mbps": 2144.6,
+      "router_cpu_pct": 17.7,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 3.03,
+      "wan_mbps": 2100.6,
+      "router_cpu_pct": 12.7,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 3.13,
+      "wan_mbps": 2156.0,
+      "router_cpu_pct": 16.0,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 3.23,
+      "wan_mbps": 2055.3,
+      "router_cpu_pct": 13.8,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 3.33,
+      "wan_mbps": 2132.4,
+      "router_cpu_pct": 16.2,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 3.43,
+      "wan_mbps": 2063.1,
+      "router_cpu_pct": 13.0,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 3.53,
+      "wan_mbps": 2148.1,
+      "router_cpu_pct": 18.1,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 3.63,
+      "wan_mbps": 2064.4,
+      "router_cpu_pct": 16.5,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 3.73,
+      "wan_mbps": 2183.8,
+      "router_cpu_pct": 16.5,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 3.83,
+      "wan_mbps": 2067.3,
+      "router_cpu_pct": 17.1,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 3.94,
+      "wan_mbps": 2188.8,
+      "router_cpu_pct": 17.7,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 4.04,
+      "wan_mbps": 2065.8,
+      "router_cpu_pct": 22.2,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 4.14,
+      "wan_mbps": 2123.5,
+      "router_cpu_pct": 35.4,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 4.24,
+      "wan_mbps": 2081.9,
+      "router_cpu_pct": 17.7,
+      "proc_cpu_pct": 9.9
+    },
+    {
+      "t": 4.34,
+      "wan_mbps": 2184.2,
+      "router_cpu_pct": 16.0,
+      "proc_cpu_pct": 9.9
+    },
+    {
+      "t": 4.44,
+      "wan_mbps": 2101.4,
+      "router_cpu_pct": 15.2,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 4.54,
+      "wan_mbps": 2175.0,
+      "router_cpu_pct": 20.5,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 4.65,
+      "wan_mbps": 2131.8,
+      "router_cpu_pct": 24.1,
+      "proc_cpu_pct": 9.9
+    },
+    {
+      "t": 4.75,
+      "wan_mbps": 2192.1,
+      "router_cpu_pct": 15.4,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 4.85,
+      "wan_mbps": 2153.9,
+      "router_cpu_pct": 15.2,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 4.95,
+      "wan_mbps": 2191.8,
+      "router_cpu_pct": 16.7,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 5.05,
+      "wan_mbps": 2091.3,
+      "router_cpu_pct": 15.9,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 5.15,
+      "wan_mbps": 2186.3,
+      "router_cpu_pct": 16.5,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 5.25,
+      "wan_mbps": 2122.5,
+      "router_cpu_pct": 12.8,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 5.35,
+      "wan_mbps": 1674.6,
+      "router_cpu_pct": 15.9,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 5.45,
+      "wan_mbps": 2162.9,
+      "router_cpu_pct": 15.4,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 5.56,
+      "wan_mbps": 2031.7,
+      "router_cpu_pct": 19.5,
+      "proc_cpu_pct": 9.9
+    },
+    {
+      "t": 5.66,
+      "wan_mbps": 2051.5,
+      "router_cpu_pct": 16.7,
+      "proc_cpu_pct": 19.8
+    },
+    {
+      "t": 5.76,
+      "wan_mbps": 2088.7,
+      "router_cpu_pct": 17.3,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 5.86,
+      "wan_mbps": 1943.4,
+      "router_cpu_pct": 12.7,
+      "proc_cpu_pct": 9.9
+    },
+    {
+      "t": 5.96,
+      "wan_mbps": 2113.6,
+      "router_cpu_pct": 14.1,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 6.06,
+      "wan_mbps": 2116.1,
+      "router_cpu_pct": 14.6,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 6.16,
+      "wan_mbps": 2028.5,
+      "router_cpu_pct": 17.5,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 6.26,
+      "wan_mbps": 2155.6,
+      "router_cpu_pct": 33.8,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 6.37,
+      "wan_mbps": 1999.7,
+      "router_cpu_pct": 26.2,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 6.47,
+      "wan_mbps": 2103.3,
+      "router_cpu_pct": 16.9,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 6.57,
+      "wan_mbps": 2096.3,
+      "router_cpu_pct": 16.5,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 6.67,
+      "wan_mbps": 2013.5,
+      "router_cpu_pct": 13.8,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 6.77,
+      "wan_mbps": 2107.5,
+      "router_cpu_pct": 22.8,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 6.87,
+      "wan_mbps": 2043.3,
+      "router_cpu_pct": 17.9,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 6.97,
+      "wan_mbps": 2160.8,
+      "router_cpu_pct": 15.2,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 7.07,
+      "wan_mbps": 2028.2,
+      "router_cpu_pct": 15.0,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 7.18,
+      "wan_mbps": 2174.3,
+      "router_cpu_pct": 14.8,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 7.28,
+      "wan_mbps": 2037.2,
+      "router_cpu_pct": 15.2,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 7.38,
+      "wan_mbps": 2144.1,
+      "router_cpu_pct": 13.8,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 7.48,
+      "wan_mbps": 1993.2,
+      "router_cpu_pct": 13.9,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 7.58,
+      "wan_mbps": 1992.6,
+      "router_cpu_pct": 12.5,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 7.68,
+      "wan_mbps": 2152.6,
+      "router_cpu_pct": 16.2,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 7.78,
+      "wan_mbps": 2071.6,
+      "router_cpu_pct": 13.9,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 7.88,
+      "wan_mbps": 2163.6,
+      "router_cpu_pct": 15.0,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 7.98,
+      "wan_mbps": 2085.7,
+      "router_cpu_pct": 13.9,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 8.09,
+      "wan_mbps": 2170.4,
+      "router_cpu_pct": 14.8,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 8.19,
+      "wan_mbps": 2072.3,
+      "router_cpu_pct": 13.9,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 8.29,
+      "wan_mbps": 2157.8,
+      "router_cpu_pct": 17.5,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 8.39,
+      "wan_mbps": 2124.7,
+      "router_cpu_pct": 23.2,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 8.49,
+      "wan_mbps": 2162.4,
+      "router_cpu_pct": 30.8,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 8.59,
+      "wan_mbps": 2150.8,
+      "router_cpu_pct": 18.8,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 8.7,
+      "wan_mbps": 2124.1,
+      "router_cpu_pct": 17.7,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 8.8,
+      "wan_mbps": 2136.1,
+      "router_cpu_pct": 16.5,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 8.9,
+      "wan_mbps": 2171.9,
+      "router_cpu_pct": 17.3,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 9.0,
+      "wan_mbps": 2123.5,
+      "router_cpu_pct": 22.8,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 9.1,
+      "wan_mbps": 2141.5,
+      "router_cpu_pct": 17.9,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 9.2,
+      "wan_mbps": 2196.5,
+      "router_cpu_pct": 17.9,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 9.3,
+      "wan_mbps": 2134.5,
+      "router_cpu_pct": 17.3,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 9.4,
+      "wan_mbps": 2148.5,
+      "router_cpu_pct": 17.5,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 9.5,
+      "wan_mbps": 2169.5,
+      "router_cpu_pct": 15.4,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 9.61,
+      "wan_mbps": 2162.0,
+      "router_cpu_pct": 17.3,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 9.71,
+      "wan_mbps": 2154.0,
+      "router_cpu_pct": 15.2,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 9.81,
+      "wan_mbps": 2141.5,
+      "router_cpu_pct": 16.0,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 9.91,
+      "wan_mbps": 2149.7,
+      "router_cpu_pct": 15.4,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 10.01,
+      "wan_mbps": 2121.0,
+      "router_cpu_pct": 17.1,
+      "proc_cpu_pct": 0.0
+    },
+    {
+      "t": 10.11,
+      "wan_mbps": 1312.5,
+      "router_cpu_pct": 14.8,
+      "proc_cpu_pct": 0.0
+    }
+  ]
+}
