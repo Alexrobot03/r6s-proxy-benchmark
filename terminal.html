@@ -1,0 +1,56 @@
+<!doctype html><html><head><meta charset="utf-8"><title>测试终端记录</title><style>*{box-sizing:border-box}body{margin:0;background:#070b12;color:#e8f1fb;font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}.wrap{width:1320px;margin:0 auto;padding:34px 36px 40px}h1{font-size:28px;margin:0 0 6px;letter-spacing:.3px}h2{font-size:17px;margin:22px 0 10px;color:#9fdff5}.sub{color:#8fa3bf;font-size:13.5px;margin-bottom:18px}.meta{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px}.tag{display:inline-block;padding:3px 10px;border-radius:999px;border:1px solid #1b3a4f;color:#9fdff5;font-size:12px}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:14px 0}.card{background:#0c1320;border:1px solid #1b2a3f;border-radius:12px;padding:14px 16px}.card .k{color:#8fa3bf;font-size:12px}.card .v{font-size:25px;font-weight:700;margin-top:4px;color:#67e8f9}.card .v.amber{color:#fbbf24}.card .s{font-size:12px;color:#7c8da6;margin-top:2px}table{width:100%;border-collapse:collapse;font-size:13.5px;background:#0c1320;border:1px solid #1b2a3f;border-radius:10px;overflow:hidden}th,td{padding:9px 12px;border-bottom:1px solid #1b2a3f;text-align:right}th:first-child,td:first-child{text-align:left}th{background:#111c2e;color:#9fdff5;font-weight:600}.note{background:#0c1b2b;border:1px solid #1d3c55;border-left:3px solid #22d3ee;padding:12px 14px;border-radius:8px;color:#c8d8ea;font-size:13.5px;line-height:1.75}.chartbox{background:#0b1220;border:1px solid #1b2a3f;border-radius:12px;padding:10px 12px 8px}.term{background:#050910;border:1px solid #1e3350;border-radius:12px;padding:18px 20px;font:13px/1.65 ui-monospace,"SF Mono",Menlo,Consolas,monospace;color:#cfe3f7;white-space:pre-wrap}.term .g{color:#6ee7b7}.term .y{color:#fbbf24}.term .c{color:#67e8f9}.term .m{color:#8fa3bf}.foot{color:#64748b;font-size:12px;margin-top:22px}.doc{font-size:12.5px;color:#8fa3bf;margin-bottom:16px}</style></head><body><div class="wrap"><h1>测试终端记录（已脱敏）</h1>
+<div class="sub">公开镜像直连测试 · 2026-12-23 · 正式 A/B 结果</div>
+<div class="term"><span class="m"># 测试负载：8 并发 HTTPS 下载 × 10 秒（公开 Ubuntu 镜像源）</span>
+<span class="c">SB warmup:</span> 206 1024
+<span class="g">sing-box-ebpf result:</span>
+{
+  &quot;kernel&quot;: &quot;sing-box-ebpf&quot;,
+  &quot;streams&quot;: 8,
+  &quot;wall_s&quot;: 10.07,
+  &quot;bytes&quot;: 2581444528,
+  &quot;mbps&quot;: 2051.7,
+  &quot;wan_rx_bytes&quot;: 2601856816,
+  &quot;router_cpu_pct&quot;: 23.5,
+  &quot;proc_cpu_pct&quot;: 41.6,
+  &quot;peak_rss_mb&quot;: 62.4,
+  &quot;sizes&quot;: [
+    277200630,
+    854982390,
+    133218038,
+    302841590,
+    335544054,
+    139919094,
+    262930166,
+    274808566
+  ],
+  &quot;errs&quot;: []
+}
+
+<span class="c">HONK warmup:</span> 206 1024
+<span class="g">honk result:</span>
+{
+  &quot;kernel&quot;: &quot;honk&quot;,
+  &quot;streams&quot;: 8,
+  &quot;wall_s&quot;: 10.11,
+  &quot;bytes&quot;: 2534995888,
+  &quot;mbps&quot;: 2005.5,
+  &quot;wan_rx_bytes&quot;: 2554304501,
+  &quot;router_cpu_pct&quot;: 17.0,
+  &quot;proc_cpu_pct&quot;: 0.9,
+  &quot;peak_rss_mb&quot;: 66.7,
+  &quot;sizes&quot;: [
+    175030006,
+    90324726,
+    724270838,
+    35913462,
+    734641910,
+    128696054,
+    374603510,
+    271515382
+  ],
+  &quot;errs&quot;: []
+}
+
+<span class="y">restored:</span> sing-box-ebpf active / watchdog active
+<span class="m"># 测试后校验：代理 204，监控巡检 exit=0，无残留测试进程</span></div>
+<div class="note" style="margin-top:16px">WAN 接收字节与下载字节一致，8/8 流均为 HTTP 200；测试结束已恢复生产内核与监控服务，临时 netns/veth 与临时配置已清理。</div>
